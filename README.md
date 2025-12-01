@@ -1,0 +1,2 @@
+# 2023240053_NaufalHasanKhadafi_LayoutVertikal
+setelah membuat layput horizontal sekaramg membuat layout vertikal android menggunakan github
